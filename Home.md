@@ -48,7 +48,7 @@ Dada a descrição geral do sistema GP-UFSJ:
 
 1. Elaborar [**Diagramas de Sequência do Sistema**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998453) (DSS) para 3 casos de uso relevantes.
 
-1. Elaborar os **Contratos** para pelo menos 3 operações pertencentes a quaisquer dos DSSs criados. Escolha operações que contenham lógica relevante, ou seja, tem que haver pós-condições (a nota depende dessa escolha!)
+1. Elaborar os [**Contratos**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998457) para pelo menos 3 operações pertencentes a quaisquer dos DSSs criados. Escolha operações que contenham lógica relevante, ou seja, tem que haver pós-condições (a nota depende dessa escolha!)
 
 ### Entregar
 
