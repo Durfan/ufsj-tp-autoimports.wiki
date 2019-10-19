@@ -42,7 +42,7 @@ Dada a descrição geral do sistema GP-UFSJ:
 
 1. Elaborar o [**Diagrama de Casos de Uso do Sistema**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998423), em conjunto com uma tabela associando os casos de uso com os respectivos requisitos cobertos e descrever em alto nível (um parágrafo) todos os casos de uso.
 
-1. Descrever pelo menos 3 **Casos de Uso no formato Completo Abstrato** que sejam relevantes (a escolha dos casos de uso tem influência na nota!)
+1. Descrever pelo menos 3 [**Casos de Uso no formato Completo Abstrato**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998439) que sejam relevantes (a escolha dos casos de uso tem influência na nota!)
 
 1. Elaborar o [**Modelo Conceitual**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998445) para o sistema.
 
