@@ -14,4 +14,42 @@ Após a entrevista com o cliente, ficaram definidos os seguintes módulos que de
 
 1. **Execução/Serviços:** neste módulo os usuários deverão ser capazes de gerenciar os serviços. Os usuários deverão ser capazes de listar os serviços em andamento, e consultar em qual etapa ele se encontra. A alteração da etapa de um serviço (andamento) é feita preferencialmente pelos próprios funcionários através do envio para o sistema através de seus smartphones ou de um dispositivo portátil em local estratégico (em que é feito a leitura do cartão do funcionário), no entanto, também poderá ser realizada por um usuário dentro do sistema proposto.
 
-1. **Controle de acesso:** este é um módulo acessível apenas aos administradores do sistema, e permite sejam alterados quais os módulos que um usuário tem acesso, visualizar os usuários cadastrados, deletá-
+1. **Controle de acesso:** este é um módulo acessível apenas aos administradores do sistema, e permite sejam alterados quais os módulos que um usuário tem acesso, visualizar os usuários cadastrados, deletá-los e também permitir a recuperação de senha de acesso a um usuário. Este módulo também deve permitir o gerenciamento de um cartão de matrícula do funcionário (utilizado para realizar o check-in dos funcionários da empresa e também para ser utilizado como confirmação de alteração de etapa no novo dispositivo pedido).
+
+1. **CRM:** esse módulo permite que sejam visualizados os históricos de contratos e informações do relacionamento com clientes e fornecedores. Os usuários poderão gerenciar e cadastrar clientes e fornecedores para que sejam feitos a integração no sistema.
+
+A sua equipe ficou responsável pelo desenvolvimento de um módulo. A empresa tem um sistema próprio de gerenciamento através de número de matrícula (formado por 12 números), tanto de fornecedores, quanto de funcionários, e pede-se que o sistema contemple essa forma de organização para que seja possível atualizar o sistema com os dados já existentes da empresa. O número de matrícula segue a seguinte organização:
+
+* 4 primeiros dígitos: ano de contrato ou inserção no sistema;
+* 3 seguintes dígitos: forma de contrato, identificado por:
+  * `000` : CLT
+  * `001`: PJ
+  * `010`: contrato sob demanda para seguradoras
+  * `011` e `111`: reservado para contratos e parcerias especiais, deve ser informado em campo específico a descrição deste 
+* 1 próximo dígito: estado do contrato (1 ativo, 0 inativo);
+* 4 próximos dígitos: número de cadastro no sistema
+
+Por fim, pede-se dois usuários padrão, com número de matrícula 000.000.000.000, 000.000.000.001 e senha pré-definida para os sócios do negócio, em que terão acesso aos módulos Controle de Acesso e CRM. Não é necessária a implementação do módulo de atualização de etapas do funcionário já que o mesmo será desenvolvido por outro setor da empresa.
+
+## Informações sobre o Trabalho Prático
+
+* **Grupos de 3 ou 4 pessoas**
+* **Cada grupo escolherá um módulo para projetar**
+➔ Dada a descrição geral do sistema GP-UFSJ:
+
+1. Gerar um **Documento de Requisitos do sistema**, com base na aula de **Coleta de Requisitos (23/10)** – o grupo que não participar perde 10% da nota.
+
+1. Elaborar o **Diagrama de Casos de Uso do Sistema**, em conjunto com uma tabela associando os casos de uso com os respectivos requisitos cobertos e descrever em alto nível (um parágrafo) todos os casos de uso.
+
+1. Descrever pelo menos 3 **Casos de Uso no formato Completo Abstrato** que sejam relevantes (a escolha dos casos de uso tem influência na nota!)
+
+1. Elaborar o **Modelo Conceitual** para o sistema.
+
+1. Elaborar **Diagramas de Sequência do Sistema** (DSS) para 3 casos de uso relevantes.
+
+1. Elaborar os **Contratos** para pelo menos 3 operações pertencentes a quaisquer dos DSSs criados. Escolha operações que contenham lógica relevante, ou seja, tem que haver pós-condições (a nota depende dessa escolha!)
+
+### Entregar:
+
+i) Modelos feitos em ferramenta CASE (por exemplo, Astah ou outra - especificar qual).
+ii) Trabalho impresso, incluindo os modelos dos itens 2 a 6 (podem copiar e colar no Word, por exemplo), de forma econômica (frente e verso).
