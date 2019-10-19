@@ -35,7 +35,8 @@ Por fim, pede-se dois usuários padrão, com número de matrícula 000.000.000.0
 
 * **Grupos de 3 ou 4 pessoas**
 * **Cada grupo escolherá um módulo para projetar**
-➔ Dada a descrição geral do sistema GP-UFSJ:
+
+Dada a descrição geral do sistema GP-UFSJ:
 
 1. Gerar um **Documento de Requisitos do sistema**, com base na aula de **Coleta de Requisitos (23/10)** – o grupo que não participar perde 10% da nota.
 
@@ -49,7 +50,7 @@ Por fim, pede-se dois usuários padrão, com número de matrícula 000.000.000.0
 
 1. Elaborar os **Contratos** para pelo menos 3 operações pertencentes a quaisquer dos DSSs criados. Escolha operações que contenham lógica relevante, ou seja, tem que haver pós-condições (a nota depende dessa escolha!)
 
-### Entregar:
+### Entregar
 
-i. Modelos feitos em ferramenta CASE (por exemplo, Astah ou outra - especificar qual).
-i. Trabalho impresso, incluindo os modelos dos itens 2 a 6 (podem copiar e colar no Word, por exemplo), de forma econômica (frente e verso).
+1. Modelos feitos em ferramenta CASE (por exemplo, Astah ou outra - especificar qual).
+1. Trabalho impresso, incluindo os modelos dos itens 2 a 6 (podem copiar e colar no Word, por exemplo), de forma econômica (frente e verso).
