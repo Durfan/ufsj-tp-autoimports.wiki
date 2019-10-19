@@ -52,5 +52,5 @@ Dada a descrição geral do sistema GP-UFSJ:
 
 ### Entregar
 
-1. Modelos feitos em ferramenta CASE (por exemplo, Astah ou outra - especificar qual).
+1. Modelos feitos em ferramenta [CASE](https://en.wikipedia.org/wiki/Computer-aided_software_engineering) (por exemplo, [Astah](http://astah.net/) ou outra - especificar qual).
 1. Trabalho impresso, incluindo os modelos dos itens 2 a 6 (podem copiar e colar no Word, por exemplo), de forma econômica (frente e verso).
