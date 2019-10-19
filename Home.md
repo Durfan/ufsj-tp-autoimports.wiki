@@ -44,7 +44,7 @@ Dada a descrição geral do sistema GP-UFSJ:
 
 1. Descrever pelo menos 3 **Casos de Uso no formato Completo Abstrato** que sejam relevantes (a escolha dos casos de uso tem influência na nota!)
 
-1. Elaborar o **Modelo Conceitual** para o sistema.
+1. Elaborar o [**Modelo Conceitual**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998445) para o sistema.
 
 1. Elaborar **Diagramas de Sequência do Sistema** (DSS) para 3 casos de uso relevantes.
 
