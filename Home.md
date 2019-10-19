@@ -1,6 +1,4 @@
-# DEPARTAMENTO DE CIÊNCIA DA COMPUTAÇÃO
-
-## Introdução à Engenharia de Software - Trabalho Prático
+# Introdução à Engenharia de Software - Trabalho Prático
 
 Você faz parte de uma empresa que foi contratada para desenvolver um sistema de planejamento de recursos empresariais – ou ERP – da empresa AutoImports. A AutoImports é uma empresa que realiza a manutenção de carros importados de luxo, e tem a disposição dos clientes os serviços de manutenção mecânica, pintura e funilaria. A empresa busca, através de uma ferramenta computacional, melhorar seu processo interno e poder ter mais transparência sobre a contabilidade da empresa e também com relação ao estado dos serviços. Por se tratar de um projeto extenso e de certa urgência, cada equipe deverá focar no desenvolvimento de um módulo do sistema, que deverão ser completamente integrados futuramente. 
 
