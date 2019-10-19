@@ -51,5 +51,5 @@ Por fim, pede-se dois usuários padrão, com número de matrícula 000.000.000.0
 
 ### Entregar:
 
-i) Modelos feitos em ferramenta CASE (por exemplo, Astah ou outra - especificar qual).
-ii) Trabalho impresso, incluindo os modelos dos itens 2 a 6 (podem copiar e colar no Word, por exemplo), de forma econômica (frente e verso).
+i. Modelos feitos em ferramenta CASE (por exemplo, Astah ou outra - especificar qual).
+i. Trabalho impresso, incluindo os modelos dos itens 2 a 6 (podem copiar e colar no Word, por exemplo), de forma econômica (frente e verso).
