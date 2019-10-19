@@ -29,7 +29,7 @@ A sua equipe ficou responsável pelo desenvolvimento de um módulo. A empresa te
 * 1 próximo dígito: estado do contrato (1 ativo, 0 inativo);
 * 4 próximos dígitos: número de cadastro no sistema
 
-Por fim, pede-se dois usuários padrão, com número de matrícula 000.000.000.000, 000.000.000.001 e senha pré-definida para os sócios do negócio, em que terão acesso aos módulos Controle de Acesso e CRM. Não é necessária a implementação do módulo de atualização de etapas do funcionário já que o mesmo será desenvolvido por outro setor da empresa.
+Por fim, pede-se dois usuários padrão, com número de matrícula `000.000.000.000`, `000.000.000.001` e senha pré-definida para os sócios do negócio, em que terão acesso aos módulos Controle de Acesso e CRM. Não é necessária a implementação do módulo de atualização de etapas do funcionário já que o mesmo será desenvolvido por outro setor da empresa.
 
 ## Informações sobre o Trabalho Prático
 
