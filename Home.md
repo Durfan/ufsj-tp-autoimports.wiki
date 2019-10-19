@@ -40,7 +40,7 @@ Dada a descrição geral do sistema GP-UFSJ:
 
 1. Gerar um [**Documento de Requisitos do sistema**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998365), com base na aula de **Coleta de Requisitos (23/10)** – o grupo que não participar perde 10% da nota.
 
-1. Elaborar o **Diagrama de Casos de Uso do Sistema**, em conjunto com uma tabela associando os casos de uso com os respectivos requisitos cobertos e descrever em alto nível (um parágrafo) todos os casos de uso.
+1. Elaborar o [**Diagrama de Casos de Uso do Sistema**](https://github.com/Durfan/ufsj-tp-autoimports/projects/1#card-27998423), em conjunto com uma tabela associando os casos de uso com os respectivos requisitos cobertos e descrever em alto nível (um parágrafo) todos os casos de uso.
 
 1. Descrever pelo menos 3 **Casos de Uso no formato Completo Abstrato** que sejam relevantes (a escolha dos casos de uso tem influência na nota!)
 
